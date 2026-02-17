@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+</head>
+<body>
+    <nav id="navbar">
+        <h2 id="logo">PORTFOLIO.</h2>
+        <ul id="navlist">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#services">SERVICES</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+        <div class="menu-icon" onclick="togglemenu()">&#9776;</div>
+    </nav>
+    <ul class="navlists">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#services">SERVICES</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    <section id="home">
+        <div id="about-div">
+            <h3>Hello It's Me</h3>
+            <h1>J VISHNU VARDHAN</h1>
+            <h3>And I'm a &nbsp; <span id="rolling-text" class="rolling-text"></span></h3>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;I'm a passionate Web Developer creating fast,responsive and user-friendly websites.
+                Skilled in Web Development and modern technologies.Turning ideas into iterative digital experiences.
+            </p>
+            <div class="soc-icons">
+                <a href=""><i class='bxl  bx-linkedin'  ></i> </a>
+                <a href=""><i class='bxl  bx-instagram' ></i></a>
+                <a href=""><i class='bxl  bx-whatsapp'  ></i> </a>
+                <a href=""><i class='bxl  bx-facebook'  ></i> </a>
+            </div>
+            <div id="btn-div"><a href="#about"><button class="about-btn"> More About Me</button></a></div>
+        </div>
+        <div id="img-div"><img id="pro-img" src="imgs\leo's.jpg"></div>
+    </section>
+    <section id="about">
+        <div id="img2-div"><img id="img2" src="imgs\leo's.jpg"></div>
+        <div id="more-about-div"><h1 style="text-align: center;">About&nbsp;&nbsp;<span style="color: aqua;">Me</span></h1><p id="about-me">
+             I’m a passionate Web Developer and Full-Stack Aspirant, currently pursuing my final year Diploma in Computer Engineering at Sri Venkateswara Government Polytechnic, Tirupati.
+             I enjoy building responsive, user-friendly web applications and turning ideas into functional digital solutions.
+             I have hands-on experience with HTML, CSS, JavaScript, Python, SQL, PHP, along with Git and GitHub for version control.
+             I’m also exploring AI agents and automation, which helps me stay aligned with modern and emerging technologies.
+             I consider myself a quick learner, problem-solver, and self-motivated developer who enjoys experimenting, improving, and learning beyond the classroom.
+             My goal is to grow into a skilled full-stack developer, contribute to meaningful projects, and continuously enhance my technical and communication skills.</p>
+             <div class="abt-btns">
+                <button id="resume-button">Resume</button>
+                <a href="#contact"><button id="contact-button">Contact Me</button></a>
+            </div>
+        </div>
+    </section>
+    <section id="skills">
+        <div id="skills-div1">
+            <h3>Technical skills</h3>
+            <div id="line-1">
+                <div id="icon-1">
+                     <i id="html" class="fa-brands fa-html5"></i>
+                     <div class="html-bar"></div>
+                </div>
+                <div id="icon-2">
+                    <i id="css" class="fa-brands fa-css3-alt"></i>
+                    <div class="css-bar"></div>
+                </div>
+                <div id="icon-3">
+                    <i id="js" class="fa-brands fa-js"></i>
+                    <div class="js-bar"></div>
+                </div>
+            </div>
+            <div id="line-2">
+                <div id="icon-4">
+                     <i id="php" class="fa-brands fa-php php"></i>
+                     <div class="php-bar"></div>
+                </div>
+                <div id="icon-5">
+                    <i id="python" class="fa-brands fa-python"></i>
+                    <div class="python-bar"></div>
+                </div>
+                <div id="icon-6">
+                    <i id="sql" class="fa-solid fa-database sql"></i>
+                    <div class="sql-bar"></div>
+                </div>
+
+                
+            </div>
+            <div id="line-3">
+                <div id="icon-7">
+                    <i id="git" class="fa-brands fa-git-alt git"></i>
+                    <div class="git-bar"></div>
+                </div>
+                <div id="icon-8">
+                    <i id="github" class="fa-brands fa-github github"></i>
+                    <div class="github-bar"></div>
+                </div>
+            </div>
+    
+        </div>
+        <div id="skills-div2">
+            <h3>Proffesional skills</h3>
+            
+        </div>
+    </section>
+    <section id="services"><h1>services</h1></section>
+    <section id="projects"><h1>projects</h1></section>
+    <section id="contact"><h1>contact</h1></section>
+
+
+
+<script>
+    function togglemenu(){
+        document.querySelector('.navlists').classList.toggle('show');
+    }
+</script>
+<script src="script.js"></script>
+</body>
+</html>
